@@ -464,11 +464,11 @@
     },
     "2026-12-03": {
       "status": "ok",
-      "articles": 5779,
+      "articles": 7815,
       "countries": 54,
-      "feeds_ok": 248,
+      "feeds_ok": 249,
       "feeds_total": 270,
-      "generated_at": "2026-12-02T17:28:14Z",
+      "generated_at": "2026-12-02T22:44:53Z",
       "alerts": [
         {
           "feed_id": "ca-natpost",
@@ -537,17 +537,6 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
         },
         {
-          "feed_id": "ke-nation",
-          "source": "Daily Nation",
-          "country": "KE",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 404: Not Found",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
-        },
-        {
           "feed_id": "ma-alyaoum24",
           "source": "اليوم 24 (Alyaoum24)",
           "country": "MA",
@@ -598,9 +587,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-12T02:00:00Z",
-          "stale_days": 20.6,
+          "stale_days": 20.9,
           "threshold_days": 7,
-          "note": "最新記事が20.6日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
+          "note": "最新記事が20.9日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "bo-abi",
@@ -664,9 +653,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 243.1,
+          "stale_days": 243.3,
           "threshold_days": 2,
-          "note": "最新記事が243.1日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "最新記事が243.3日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -715,5 +704,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T17:43:44Z"
+  "updated_at": "2026-12-02T22:59:41Z"
 }
