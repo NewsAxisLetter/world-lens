@@ -661,23 +661,12 @@
     },
     "2026-12-04": {
       "status": "ok",
-      "articles": 7295,
+      "articles": 10592,
       "countries": 54,
-      "feeds_ok": 248,
+      "feeds_ok": 249,
       "feeds_total": 270,
-      "generated_at": "2026-12-04T02:00:36Z",
+      "generated_at": "2026-12-04T11:05:09Z",
       "alerts": [
-        {
-          "feed_id": "ae-khaleejtimes",
-          "source": "Khaleej Times",
-          "country": "AE",
-          "status": "empty",
-          "error": null,
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "接続はできましたが記事が0件でした（配信形式の変更が疑われます）"
-        },
         {
           "feed_id": "ca-natpost",
           "source": "National Post",
@@ -718,9 +707,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-30T21:29:21Z",
-          "stale_days": 3.2,
+          "stale_days": 3.6,
           "threshold_days": 3,
-          "note": "最新記事が3.2日前で、閾値3日を超えています（件数は15件あるため接続自体は成功しています）"
+          "note": "最新記事が3.6日前で、閾値3日を超えています（件数は15件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "de-spiegel",
@@ -729,9 +718,20 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-30T12:13:00Z",
-          "stale_days": 3.6,
+          "stale_days": 4.0,
           "threshold_days": 3,
-          "note": "最新記事が3.6日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が4.0日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "et-reporter",
+          "source": "The Reporter Ethiopia",
+          "country": "ET",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 304: Not Modified",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 304: Not Modified"
         },
         {
           "feed_id": "in-express",
@@ -795,9 +795,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-12T02:00:00Z",
-          "stale_days": 22.0,
+          "stale_days": 22.4,
           "threshold_days": 7,
-          "note": "最新記事が22.0日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
+          "note": "最新記事が22.4日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "bo-abi",
@@ -844,26 +844,15 @@
           "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: not well-formed (invalid token): line 59, column 112"
         },
         {
-          "feed_id": "ae-thenational-energy",
-          "source": "The National (Business/Energy)",
-          "country": "AE",
-          "status": "empty",
-          "error": null,
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "接続はできましたが記事が0件でした（配信形式の変更が疑われます）"
-        },
-        {
           "feed_id": "eg-egyptoilgas",
           "source": "Egypt Oil & Gas",
           "country": "EG",
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 244.4,
+          "stale_days": 244.8,
           "threshold_days": 2,
-          "note": "最新記事が244.4日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "最新記事が244.8日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -912,5 +901,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T02:15:09Z"
+  "updated_at": "2026-12-04T11:19:36Z"
 }
