@@ -1746,11 +1746,11 @@
     },
     "2026-12-08": {
       "status": "ok",
-      "articles": 8544,
+      "articles": 11086,
       "countries": 54,
-      "feeds_ok": 248,
+      "feeds_ok": 247,
       "feeds_total": 270,
-      "generated_at": "2026-12-08T07:42:51Z",
+      "generated_at": "2026-12-08T11:52:54Z",
       "alerts": [
         {
           "feed_id": "ca-natpost",
@@ -1792,9 +1792,31 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-30T12:13:00Z",
-          "stale_days": 7.8,
+          "stale_days": 8.0,
           "threshold_days": 3,
-          "note": "最新記事が7.8日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が8.0日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "eg-almasry",
+          "source": "Al-Masry Al-Youm",
+          "country": "EG",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2025-09-30T16:51:04Z",
+          "stale_days": 433.8,
+          "threshold_days": 3,
+          "note": "最新記事が433.8日前で、閾値3日を超えています（件数は50件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "et-reporter",
+          "source": "The Reporter Ethiopia",
+          "country": "ET",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 304: Not Modified",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 304: Not Modified"
         },
         {
           "feed_id": "id-tempo",
@@ -1828,17 +1850,6 @@
           "stale_days": null,
           "threshold_days": 3,
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
-        },
-        {
-          "feed_id": "ke-elephant",
-          "source": "The Elephant",
-          "country": "KE",
-          "status": "stale",
-          "error": null,
-          "latest_published_at": "2026-12-03T10:00:00Z",
-          "stale_days": 4.9,
-          "threshold_days": 3,
-          "note": "最新記事が4.9日前で、閾値3日を超えています（件数は12件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "ma-alyaoum24",
@@ -1880,9 +1891,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-12T02:00:00Z",
-          "stale_days": 26.2,
+          "stale_days": 26.4,
           "threshold_days": 7,
-          "note": "最新記事が26.2日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
+          "note": "最新記事が26.4日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "bo-abi",
@@ -1935,9 +1946,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 248.7,
+          "stale_days": 248.9,
           "threshold_days": 2,
-          "note": "最新記事が248.7日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "最新記事が248.9日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -1957,9 +1968,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-04T21:49:40Z",
-          "stale_days": 3.4,
+          "stale_days": 3.6,
           "threshold_days": 2,
-          "note": "最新記事が3.4日前で、閾値2日を超えています（件数は200件あるため接続自体は成功しています）"
+          "note": "最新記事が3.6日前で、閾値2日を超えています（件数は200件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "sa-argaam",
@@ -1997,5 +2008,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T07:57:54Z"
+  "updated_at": "2026-12-08T12:07:28Z"
 }
