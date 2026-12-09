@@ -2009,11 +2009,11 @@
     },
     "2026-12-09": {
       "status": "ok",
-      "articles": 8578,
+      "articles": 11847,
       "countries": 54,
-      "feeds_ok": 249,
+      "feeds_ok": 248,
       "feeds_total": 270,
-      "generated_at": "2026-12-09T06:45:16Z",
+      "generated_at": "2026-12-09T12:43:59Z",
       "alerts": [
         {
           "feed_id": "ca-natpost",
@@ -2055,9 +2055,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-30T12:13:00Z",
-          "stale_days": 8.8,
+          "stale_days": 9.0,
           "threshold_days": 3,
-          "note": "最新記事が8.8日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が9.0日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "in-express",
@@ -2082,6 +2082,17 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
         },
         {
+          "feed_id": "ke-nation",
+          "source": "Daily Nation",
+          "country": "KE",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 404: Not Found",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
+        },
+        {
           "feed_id": "ma-alyaoum24",
           "source": "اليوم 24 (Alyaoum24)",
           "country": "MA",
@@ -2093,15 +2104,15 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
-          "feed_id": "mm-myanmarnow",
-          "source": "Myanmar Now",
-          "country": "MM",
+          "feed_id": "ve-efectococuyo",
+          "source": "Efecto Cocuyo",
+          "country": "VE",
           "status": "failed",
-          "error": "XMLとして読めませんでした: syntax error: line 1, column 0",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: syntax error: line 1, column 0"
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "feed_id": "ve-talcual",
@@ -2176,9 +2187,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 249.6,
+          "stale_days": 249.9,
           "threshold_days": 2,
-          "note": "最新記事が249.6日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "最新記事が249.9日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "ga-legabonais",
@@ -2187,9 +2198,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-06T16:15:55Z",
-          "stale_days": 2.6,
+          "stale_days": 2.9,
           "threshold_days": 2,
-          "note": "最新記事が2.6日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が2.9日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -2209,9 +2220,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-04T21:49:40Z",
-          "stale_days": 4.4,
+          "stale_days": 4.6,
           "threshold_days": 2,
-          "note": "最新記事が4.4日前で、閾値2日を超えています（件数は200件あるため接続自体は成功しています）"
+          "note": "最新記事が4.6日前で、閾値2日を超えています（件数は200件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "sa-argaam",
@@ -2249,5 +2260,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-09T06:59:08Z"
+  "updated_at": "2026-12-09T12:59:37Z"
 }
