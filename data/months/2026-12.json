@@ -2491,11 +2491,11 @@
     },
     "2026-12-11": {
       "status": "ok",
-      "articles": 5932,
+      "articles": 9481,
       "countries": 54,
       "feeds_ok": 250,
       "feeds_total": 270,
-      "generated_at": "2026-12-10T15:24:08Z",
+      "generated_at": "2026-12-11T02:35:53Z",
       "alerts": [
         {
           "feed_id": "ca-natpost",
@@ -2531,15 +2531,26 @@
           "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
         },
         {
+          "feed_id": "cn-cdt",
+          "source": "China Digital Times",
+          "country": "CN",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-08T02:28:30Z",
+          "stale_days": 3.0,
+          "threshold_days": 3,
+          "note": "最新記事が3.0日前で、閾値3日を超えています（件数は15件あるため接続自体は成功しています）"
+        },
+        {
           "feed_id": "de-spiegel",
           "source": "Der Spiegel",
           "country": "DE",
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-30T12:13:00Z",
-          "stale_days": 10.1,
+          "stale_days": 10.6,
           "threshold_days": 3,
-          "note": "最新記事が10.1日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が10.6日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "in-express",
@@ -2564,31 +2575,9 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
         },
         {
-          "feed_id": "ke-kbc",
-          "source": "KBC",
-          "country": "KE",
-          "status": "failed",
-          "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
-        },
-        {
           "feed_id": "ma-alyaoum24",
           "source": "اليوم 24 (Alyaoum24)",
           "country": "MA",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "feed_id": "ve-efectococuyo",
-          "source": "Efecto Cocuyo",
-          "country": "VE",
           "status": "failed",
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "latest_published_at": null,
@@ -2617,6 +2606,17 @@
           "stale_days": null,
           "threshold_days": 3,
           "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
+        },
+        {
+          "feed_id": "vn-thanhnien",
+          "source": "Thanh Niên",
+          "country": "VN",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 502: Bad Gateway",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 502: Bad Gateway"
         },
         {
           "feed_id": "ua-espreso",
@@ -2658,9 +2658,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 251.0,
+          "stale_days": 251.5,
           "threshold_days": 2,
-          "note": "最新記事が251.0日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "最新記事が251.5日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "ge-forbes",
@@ -2669,9 +2669,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-08T14:46:39Z",
-          "stale_days": 2.0,
+          "stale_days": 2.5,
           "threshold_days": 2,
-          "note": "最新記事が2.0日前で、閾値2日を超えています（件数は4件あるため接続自体は成功しています）"
+          "note": "最新記事が2.5日前で、閾値2日を超えています（件数は4件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -2699,12 +2699,12 @@
           "feed_id": "ug-businessfocus",
           "source": "Business Focus",
           "country": "UG",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 404: Not Found",
-          "latest_published_at": null,
-          "stale_days": null,
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-08T04:15:20Z",
+          "stale_days": 2.9,
           "threshold_days": 2,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
+          "note": "最新記事が2.9日前で、閾値2日を超えています（件数は20件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "vn-vietnamnews-economy",
@@ -2720,5 +2720,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T15:40:36Z"
+  "updated_at": "2026-12-11T02:50:10Z"
 }
