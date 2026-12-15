@@ -3938,11 +3938,11 @@
     },
     "2026-12-16": {
       "status": "ok",
-      "articles": 5867,
+      "articles": 7900,
       "countries": 54,
-      "feeds_ok": 243,
+      "feeds_ok": 246,
       "feeds_total": 270,
-      "generated_at": "2026-12-15T16:04:47Z",
+      "generated_at": "2026-12-15T20:19:40Z",
       "alerts": [
         {
           "feed_id": "ca-natpost",
@@ -3962,9 +3962,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-04T15:17:51Z",
-          "stale_days": 11.0,
+          "stale_days": 11.2,
           "threshold_days": 7,
-          "note": "最新記事が11.0日前で、閾値7日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が11.2日前で、閾値7日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "cd-zoomeco",
@@ -3995,9 +3995,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-12T01:49:32Z",
-          "stale_days": 3.6,
+          "stale_days": 3.8,
           "threshold_days": 3,
-          "note": "最新記事が3.6日前で、閾値3日を超えています（件数は15件あるため接続自体は成功しています）"
+          "note": "最新記事が3.8日前で、閾値3日を超えています（件数は15件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "de-spiegel",
@@ -4006,20 +4006,20 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-30T12:13:00Z",
-          "stale_days": 15.2,
+          "stale_days": 15.3,
           "threshold_days": 3,
-          "note": "最新記事が15.2日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が15.3日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "et-reporter",
           "source": "The Reporter Ethiopia",
           "country": "ET",
           "status": "failed",
-          "error": "HTTPError: HTTP Error 202: unexpected status",
+          "error": "HTTPError: HTTP Error 304: Not Modified",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 304: Not Modified"
         },
         {
           "feed_id": "in-express",
@@ -4077,17 +4077,6 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
-          "feed_id": "ve-ultimasnoticias",
-          "source": "Últimas Noticias",
-          "country": "VE",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 202: unexpected status",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
-        },
-        {
           "feed_id": "bo-abi",
           "source": "ABI (Agencia Boliviana de Información)",
           "country": "BO",
@@ -4125,22 +4114,11 @@
           "source": "Times of Zambia",
           "country": "ZM",
           "status": "failed",
-          "error": "HTTPError: HTTP Error 202: unexpected status",
+          "error": "XMLとして読めませんでした: not well-formed (invalid token): line 59, column 112",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
-        },
-        {
-          "feed_id": "zw-newzimbabwe",
-          "source": "NewZimbabwe.com",
-          "country": "ZW",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 202: unexpected status",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
+          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: not well-formed (invalid token): line 59, column 112"
         },
         {
           "feed_id": "eg-egyptoilgas",
@@ -4149,9 +4127,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 256.0,
+          "stale_days": 256.2,
           "threshold_days": 2,
-          "note": "最新記事が256.0日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "最新記事が256.2日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "fr-lemonde-energies",
@@ -4160,9 +4138,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-12T13:00:20Z",
-          "stale_days": 3.1,
+          "stale_days": 3.3,
           "threshold_days": 2,
-          "note": "最新記事が3.1日前で、閾値2日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が3.3日前で、閾値2日を超えています（件数は20件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "ga-legabonais",
@@ -4171,9 +4149,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-10T21:07:01Z",
-          "stale_days": 4.8,
+          "stale_days": 5.0,
           "threshold_days": 2,
-          "note": "最新記事が4.8日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が5.0日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -4185,17 +4163,6 @@
           "stale_days": null,
           "threshold_days": 2,
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "feed_id": "mz-opais",
-          "source": "O País",
-          "country": "MZ",
-          "status": "failed",
-          "error": "URLError: <urlopen error timed out>",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
         },
         {
           "feed_id": "ph-inquirer",
@@ -4244,5 +4211,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T16:22:25Z"
+  "updated_at": "2026-12-15T20:34:54Z"
 }
