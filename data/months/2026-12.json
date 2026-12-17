@@ -4212,11 +4212,11 @@
     },
     "2026-12-17": {
       "status": "ok",
-      "articles": 5811,
+      "articles": 8080,
       "countries": 54,
-      "feeds_ok": 248,
+      "feeds_ok": 245,
       "feeds_total": 270,
-      "generated_at": "2026-12-16T19:29:12Z",
+      "generated_at": "2026-12-17T02:24:05Z",
       "alerts": [
         {
           "feed_id": "ca-natpost",
@@ -4258,9 +4258,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-12T01:49:32Z",
-          "stale_days": 4.7,
+          "stale_days": 5.0,
           "threshold_days": 3,
-          "note": "最新記事が4.7日前で、閾値3日を超えています（件数は15件あるため接続自体は成功しています）"
+          "note": "最新記事が5.0日前で、閾値3日を超えています（件数は15件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "de-spiegel",
@@ -4269,9 +4269,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-11-30T12:13:00Z",
-          "stale_days": 16.3,
+          "stale_days": 16.6,
           "threshold_days": 3,
-          "note": "最新記事が16.3日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が16.6日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "eg-madamasr",
@@ -4280,9 +4280,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-13T16:22:50Z",
-          "stale_days": 3.1,
+          "stale_days": 3.4,
           "threshold_days": 3,
-          "note": "最新記事が3.1日前で、閾値3日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が3.4日前で、閾値3日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "in-express",
@@ -4318,6 +4318,28 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
+          "feed_id": "mm-myanmarnow",
+          "source": "Myanmar Now",
+          "country": "MM",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "ng-nan-b",
+          "source": "News Agency of Nigeria (NAN)",
+          "country": "NG",
+          "status": "failed",
+          "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
           "feed_id": "ve-efectococuyo",
           "source": "Efecto Cocuyo",
           "country": "VE",
@@ -4338,6 +4360,17 @@
           "stale_days": null,
           "threshold_days": 3,
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "za-sanews",
+          "source": "SAnews (GCIS)",
+          "country": "ZA",
+          "status": "failed",
+          "error": "TimeoutError: The read operation timed out",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: TimeoutError: The read operation timed out"
         },
         {
           "feed_id": "bo-abi",
@@ -4362,6 +4395,17 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
+          "feed_id": "hu-telex",
+          "source": "Telex",
+          "country": "HU",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
           "feed_id": "zm-timesofzambia",
           "source": "Times of Zambia",
           "country": "ZM",
@@ -4373,26 +4417,15 @@
           "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: not well-formed (invalid token): line 59, column 112"
         },
         {
-          "feed_id": "zw-nehanda",
-          "source": "Nehanda Radio",
-          "country": "ZW",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
           "feed_id": "eg-egyptoilgas",
           "source": "Egypt Oil & Gas",
           "country": "EG",
-          "status": "stale",
-          "error": null,
-          "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 257.2,
+          "status": "failed",
+          "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+          "latest_published_at": null,
+          "stale_days": null,
           "threshold_days": 2,
-          "note": "最新記事が257.2日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error [Errno 101] Network is unreachable>"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -4445,9 +4478,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-14T03:45:00Z",
-          "stale_days": 2.7,
+          "stale_days": 3.0,
           "threshold_days": 2,
-          "note": "最新記事が2.7日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
+          "note": "最新記事が3.0日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "vn-vietnamnews-economy",
@@ -4463,5 +4496,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-16T19:44:46Z"
+  "updated_at": "2026-12-17T02:43:36Z"
 }
