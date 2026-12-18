@@ -4497,23 +4497,12 @@
     },
     "2026-12-18": {
       "status": "ok",
-      "articles": 8867,
+      "articles": 10836,
       "countries": 54,
-      "feeds_ok": 246,
+      "feeds_ok": 252,
       "feeds_total": 270,
-      "generated_at": "2026-12-18T01:31:49Z",
+      "generated_at": "2026-12-18T06:32:36Z",
       "alerts": [
-        {
-          "feed_id": "ae-khaleejtimes",
-          "source": "Khaleej Times",
-          "country": "AE",
-          "status": "empty",
-          "error": null,
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "接続はできましたが記事が0件でした（配信形式の変更が疑われます）"
-        },
         {
           "feed_id": "ca-natpost",
           "source": "National Post",
@@ -4581,28 +4570,6 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
-          "feed_id": "ng-dailytrust",
-          "source": "Daily Trust",
-          "country": "NG",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
-        },
-        {
-          "feed_id": "ng-nan-b",
-          "source": "News Agency of Nigeria (NAN)",
-          "country": "NG",
-          "status": "failed",
-          "error": "XMLとして読めませんでした: not well-formed (invalid token): line 1, column 1",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: not well-formed (invalid token): line 1, column 1"
-        },
-        {
           "feed_id": "ve-efectococuyo",
           "source": "Efecto Cocuyo",
           "country": "VE",
@@ -4625,31 +4592,9 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
-          "feed_id": "vn-luatkhoa",
-          "source": "Luật Khoa",
-          "country": "VN",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
           "feed_id": "ua-espreso",
           "source": "Espreso TV",
           "country": "UA",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "feed_id": "hu-telex",
-          "source": "Telex",
-          "country": "HU",
           "status": "failed",
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "latest_published_at": null,
@@ -4673,22 +4618,11 @@
           "source": "Times of Zambia",
           "country": "ZM",
           "status": "failed",
-          "error": "URLError: <urlopen error timed out>",
+          "error": "XMLとして読めませんでした: not well-formed (invalid token): line 59, column 112",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
-        },
-        {
-          "feed_id": "zw-newzimbabwe",
-          "source": "NewZimbabwe.com",
-          "country": "ZW",
-          "status": "failed",
-          "error": "URLError: <urlopen error timed out>",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
+          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: not well-formed (invalid token): line 59, column 112"
         },
         {
           "feed_id": "ga-union",
@@ -4708,9 +4642,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 258.4,
+          "stale_days": 258.6,
           "threshold_days": 2,
-          "note": "最新記事が258.4日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "最新記事が258.6日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -4752,9 +4686,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-14T03:45:00Z",
-          "stale_days": 3.9,
+          "stale_days": 4.1,
           "threshold_days": 2,
-          "note": "最新記事が3.9日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
+          "note": "最新記事が4.1日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "vn-vietnamnews-economy",
@@ -4770,5 +4704,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-18T01:49:03Z"
+  "updated_at": "2026-12-18T06:46:04Z"
 }
