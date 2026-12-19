@@ -4705,110 +4705,44 @@
     },
     "2026-12-19": {
       "status": "ok",
-      "articles": 8387,
+      "articles": 10050,
       "countries": 54,
-      "feeds_ok": 238,
+      "feeds_ok": 252,
       "feeds_total": 270,
-      "generated_at": "2026-12-19T01:18:32Z",
+      "generated_at": "2026-12-19T06:10:30Z",
       "alerts": [
-        {
-          "feed_id": "ae-khaleejtimes",
-          "source": "Khaleej Times",
-          "country": "AE",
-          "status": "empty",
-          "error": null,
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "接続はできましたが記事が0件でした（配信形式の変更が疑われます）"
-        },
-        {
-          "feed_id": "ar-derechadiario-gn",
-          "source": "La Derecha Diario (via Google News)",
-          "country": "AR",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 503: Service Unavailable",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 503: Service Unavailable"
-        },
-        {
-          "feed_id": "au-theaustralian-gn",
-          "source": "The Australian (via Google News)",
-          "country": "AU",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 503: Service Unavailable",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 503: Service Unavailable"
-        },
         {
           "feed_id": "cd-zoomeco",
           "source": "Zoom Eco",
           "country": "CD",
           "status": "failed",
-          "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
+          "error": "XMLとして読めませんでした: mismatched tag: line 46, column 2",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 415: Unsupported Media Type"
+          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: mismatched tag: line 46, column 2"
         },
         {
-          "feed_id": "cl-emol-gn",
-          "source": "Emol (via Google News)",
+          "feed_id": "cl-elsiglo",
+          "source": "El Siglo",
           "country": "CL",
           "status": "failed",
-          "error": "HTTPError: HTTP Error 503: Service Unavailable",
+          "error": "URLError: <urlopen error timed out>",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 503: Service Unavailable"
+          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
         },
         {
-          "feed_id": "co-elespectador-gn",
-          "source": "El Espectador (via Google News)",
-          "country": "CO",
+          "feed_id": "in-express",
+          "source": "The Indian Express",
+          "country": "IN",
           "status": "failed",
-          "error": "HTTPError: HTTP Error 503: Service Unavailable",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
           "latest_published_at": null,
           "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 503: Service Unavailable"
-        },
-        {
-          "feed_id": "cu-cubanet-gn",
-          "source": "CubaNet (via Google News)",
-          "country": "CU",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 503: Service Unavailable",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 503: Service Unavailable"
-        },
-        {
-          "feed_id": "et-ethiopiainsight",
-          "source": "Ethiopia Insight",
-          "country": "ET",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 429: Too Many Requests",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 10,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 429: Too Many Requests"
-        },
-        {
-          "feed_id": "et-reporter",
-          "source": "The Reporter Ethiopia",
-          "country": "ET",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 202: unexpected status",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
+          "threshold_days": 2,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "feed_id": "in-scroll",
@@ -4844,52 +4778,8 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
-          "feed_id": "mm-gnlm-gn",
-          "source": "Global New Light of Myanmar (via Google News)",
-          "country": "MM",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 503: Service Unavailable",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 503: Service Unavailable"
-        },
-        {
-          "feed_id": "mm-myanmarnow",
-          "source": "Myanmar Now",
-          "country": "MM",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "feed_id": "ng-nan-b",
-          "source": "News Agency of Nigeria (NAN)",
-          "country": "NG",
-          "status": "failed",
-          "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error [Errno 101] Network is unreachable>"
-        },
-        {
-          "feed_id": "pk-app",
-          "source": "Associated Press of Pakistan",
-          "country": "PK",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "feed_id": "ve-efectococuyo",
-          "source": "Efecto Cocuyo",
+          "feed_id": "ve-talcual",
+          "source": "TalCual",
           "country": "VE",
           "status": "failed",
           "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -4899,26 +4789,15 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
-          "feed_id": "ve-elpitazo",
-          "source": "El Pitazo",
-          "country": "VE",
+          "feed_id": "ua-espreso",
+          "source": "Espreso TV",
+          "country": "UA",
           "status": "failed",
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "feed_id": "ve-ultimasnoticias",
-          "source": "Últimas Noticias",
-          "country": "VE",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 202: unexpected status",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
         },
         {
           "feed_id": "am-armradio",
@@ -4936,66 +4815,33 @@
           "source": "APA",
           "country": "AZ",
           "status": "failed",
-          "error": "XMLとして読めませんでした: not well-formed (invalid token): line 297, column 30",
+          "error": "XMLとして読めませんでした: not well-formed (invalid token): line 351, column 30",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: not well-formed (invalid token): line 297, column 30"
-        },
-        {
-          "feed_id": "az-meydantv",
-          "source": "Meydan TV",
-          "country": "AZ",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: not well-formed (invalid token): line 351, column 30"
         },
         {
           "feed_id": "zm-timesofzambia",
           "source": "Times of Zambia",
           "country": "ZM",
           "status": "failed",
-          "error": "HTTPError: HTTP Error 202: unexpected status",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.times.co.zm'. (_ssl.c:1011)>",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
-        },
-        {
-          "feed_id": "zw-newzimbabwe",
-          "source": "NewZimbabwe.com",
-          "country": "ZW",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 202: unexpected status",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
-        },
-        {
-          "feed_id": "cl-nuevamineria",
-          "source": "Nueva Minería y Energía",
-          "country": "CL",
-          "status": "failed",
-          "error": "URLError: <urlopen error timed out>",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
+          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.times.co.zm'. (_ssl.c:1011)>"
         },
         {
           "feed_id": "eg-egyptoilgas",
           "source": "Egypt Oil & Gas",
           "country": "EG",
-          "status": "failed",
-          "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-          "latest_published_at": null,
-          "stale_days": null,
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-04-03T15:33:17Z",
+          "stale_days": 259.6,
           "threshold_days": 2,
-          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error [Errno 101] Network is unreachable>"
+          "note": "最新記事が259.6日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "ga-legabonais",
@@ -5004,31 +4850,20 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-16T10:36:05Z",
-          "stale_days": 2.6,
+          "stale_days": 2.8,
           "threshold_days": 2,
-          "note": "最新記事が2.6日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が2.8日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
-          "feed_id": "gn-mosaique",
-          "source": "Mosaïque Guinée",
-          "country": "GN",
+          "feed_id": "jp-gasenenews",
+          "source": "ガスエネルギー新聞",
+          "country": "JP",
           "status": "failed",
-          "error": "URLError: <urlopen error timed out>",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 2,
-          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
-        },
-        {
-          "feed_id": "pe-rumbominero",
-          "source": "Rumbo Minero",
-          "country": "PE",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 415: Unsupported Media Type"
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
           "feed_id": "ph-inquirer",
@@ -5042,15 +4877,26 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
+          "feed_id": "sa-argaam",
+          "source": "Argaam",
+          "country": "SA",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 202: unexpected status",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 2,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
+        },
+        {
           "feed_id": "th-prachachat",
           "source": "Prachachat Turakij",
           "country": "TH",
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-14T03:45:00Z",
-          "stale_days": 4.9,
+          "stale_days": 5.1,
           "threshold_days": 2,
-          "note": "最新記事が4.9日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
+          "note": "最新記事が5.1日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "vn-vietnamnews-economy",
@@ -5066,5 +4912,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T01:41:08Z"
+  "updated_at": "2026-12-19T06:23:13Z"
 }
