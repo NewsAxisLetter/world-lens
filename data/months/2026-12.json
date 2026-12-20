@@ -4913,22 +4913,33 @@
     },
     "2026-12-20": {
       "status": "ok",
-      "articles": 4762,
+      "articles": 7142,
       "countries": 54,
-      "feeds_ok": 248,
+      "feeds_ok": 243,
       "feeds_total": 270,
-      "generated_at": "2026-12-19T15:00:57Z",
+      "generated_at": "2026-12-20T00:57:56Z",
       "alerts": [
+        {
+          "feed_id": "ae-khaleejtimes",
+          "source": "Khaleej Times",
+          "country": "AE",
+          "status": "empty",
+          "error": null,
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 2,
+          "note": "接続はできましたが記事が0件でした（配信形式の変更が疑われます）"
+        },
         {
           "feed_id": "cd-zoomeco",
           "source": "Zoom Eco",
           "country": "CD",
           "status": "failed",
-          "error": "XMLとして読めませんでした: mismatched tag: line 46, column 2",
+          "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: mismatched tag: line 46, column 2"
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 415: Unsupported Media Type"
         },
         {
           "feed_id": "cl-elsiglo",
@@ -4942,26 +4953,26 @@
           "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
         },
         {
+          "feed_id": "cu-14ymedio",
+          "source": "14ymedio",
+          "country": "CU",
+          "status": "failed",
+          "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
           "feed_id": "eg-almasry",
           "source": "Al-Masry Al-Youm",
           "country": "EG",
           "status": "stale",
           "error": null,
           "latest_published_at": "2020-06-07T21:32:03Z",
-          "stale_days": 2385.7,
+          "stale_days": 2386.1,
           "threshold_days": 3,
-          "note": "最新記事が2385.7日前で、閾値3日を超えています（件数は49件あるため接続自体は成功しています）"
-        },
-        {
-          "feed_id": "et-fana",
-          "source": "Fana Broadcasting",
-          "country": "ET",
-          "status": "stale",
-          "error": null,
-          "latest_published_at": "2026-12-17T14:50:53Z",
-          "stale_days": 2.0,
-          "threshold_days": 2,
-          "note": "最新記事が2.0日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が2386.1日前で、閾値3日を超えています（件数は49件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "in-express",
@@ -5041,6 +5052,17 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
+          "feed_id": "hu-telex",
+          "source": "Telex",
+          "country": "HU",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
           "feed_id": "am-armradio",
           "source": "Public Radio of Armenia",
           "country": "AM",
@@ -5069,9 +5091,20 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 260.0,
+          "stale_days": 260.4,
           "threshold_days": 2,
-          "note": "最新記事が260.0日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "最新記事が260.4日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "et-capital",
+          "source": "Capital Ethiopia",
+          "country": "ET",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 2,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 415: Unsupported Media Type"
         },
         {
           "feed_id": "ga-legabonais",
@@ -5080,9 +5113,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-16T10:36:05Z",
-          "stale_days": 3.2,
+          "stale_days": 3.6,
           "threshold_days": 2,
-          "note": "最新記事が3.2日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が3.6日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -5105,6 +5138,17 @@
           "stale_days": null,
           "threshold_days": 2,
           "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: mismatched tag: line 39, column 2"
+        },
+        {
+          "feed_id": "pe-rumbominero",
+          "source": "Rumbo Minero",
+          "country": "PE",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 2,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 415: Unsupported Media Type"
         },
         {
           "feed_id": "ph-inquirer",
@@ -5135,9 +5179,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-14T03:45:00Z",
-          "stale_days": 5.5,
+          "stale_days": 5.9,
           "threshold_days": 2,
-          "note": "最新記事が5.5日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
+          "note": "最新記事が5.9日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "ug-businessfocus",
@@ -5146,9 +5190,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-17T13:05:00Z",
-          "stale_days": 2.1,
+          "stale_days": 2.5,
           "threshold_days": 2,
-          "note": "最新記事が2.1日前で、閾値2日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が2.5日前で、閾値2日を超えています（件数は20件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "vn-vietnamnews-economy",
@@ -5160,9 +5204,20 @@
           "stale_days": null,
           "threshold_days": 2,
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "zm-zambiamonitor",
+          "source": "Zambia Monitor",
+          "country": "ZM",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 2,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 415: Unsupported Media Type"
         }
       ]
     }
   },
-  "updated_at": "2026-12-19T15:14:02Z"
+  "updated_at": "2026-12-20T01:17:46Z"
 }
