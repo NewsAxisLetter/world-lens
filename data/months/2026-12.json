@@ -7597,7 +7597,501 @@
           "note": "最新記事が3.7日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         }
       ]
+    },
+    "2026-12-28": {
+      "status": "ok",
+      "articles": 4124,
+      "countries": 53,
+      "feeds_ok": 226,
+      "feeds_total": 270,
+      "generated_at": "2026-12-27T16:08:32Z",
+      "alerts": [
+        {
+          "feed_id": "ar-derechadiario-gn",
+          "source": "La Derecha Diario (via Google News)",
+          "country": "AR",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 503: Service Unavailable",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "feed_id": "ca-natobserver",
+          "source": "Canada's National Observer",
+          "country": "CA",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-24T11:29:55Z",
+          "stale_days": 3.2,
+          "threshold_days": 3,
+          "note": "最新記事が3.2日前で、閾値3日を超えています（件数は25件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "cd-zoomeco",
+          "source": "Zoom Eco",
+          "country": "CD",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 415: Unsupported Media Type"
+        },
+        {
+          "feed_id": "de-spiegel",
+          "source": "Der Spiegel",
+          "country": "DE",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-17T16:03:00Z",
+          "stale_days": 10.0,
+          "threshold_days": 3,
+          "note": "最新記事が10.0日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "eg-almasry",
+          "source": "Al-Masry Al-Youm",
+          "country": "EG",
+          "status": "failed",
+          "error": "XMLとして読めませんでした: undefined entity: line 46, column 25",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: undefined entity: line 46, column 25"
+        },
+        {
+          "feed_id": "et-reporter",
+          "source": "The Reporter Ethiopia",
+          "country": "ET",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 202: unexpected status",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
+        },
+        {
+          "feed_id": "it-libero",
+          "source": "Libero Quotidiano",
+          "country": "IT",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 404: Not Found",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "feed_id": "ke-elephant",
+          "source": "The Elephant",
+          "country": "KE",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-22T11:00:00Z",
+          "stale_days": 5.2,
+          "threshold_days": 3,
+          "note": "最新記事が5.2日前で、閾値3日を超えています（件数は12件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ma-alyaoum24",
+          "source": "اليوم 24 (Alyaoum24)",
+          "country": "MA",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "ru-novayagazeta-eu",
+          "source": "Novaya Gazeta Europe",
+          "country": "RU",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-24T13:51:54Z",
+          "stale_days": 3.1,
+          "threshold_days": 3,
+          "note": "最新記事が3.1日前で、閾値3日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ve-efectococuyo",
+          "source": "Efecto Cocuyo",
+          "country": "VE",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "ve-elpitazo",
+          "source": "El Pitazo",
+          "country": "VE",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "ve-ultimasnoticias",
+          "source": "Últimas Noticias",
+          "country": "VE",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 202: unexpected status",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
+        },
+        {
+          "feed_id": "za-amabhungane",
+          "source": "amaBhungane",
+          "country": "ZA",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-17T23:18:13Z",
+          "stale_days": 9.7,
+          "threshold_days": 7,
+          "note": "最新記事が9.7日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "uz-ozodlik",
+          "source": "Ozodlik (RFE/RL Uzbek)",
+          "country": "UZ",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-22T11:11:46Z",
+          "stale_days": 5.2,
+          "threshold_days": 3,
+          "note": "最新記事が5.2日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ug-independent",
+          "source": "The Independent (Uganda)",
+          "country": "UG",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-17T13:26:34Z",
+          "stale_days": 10.1,
+          "threshold_days": 3,
+          "note": "最新記事が10.1日前で、閾値3日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "am-armradio",
+          "source": "Public Radio of Armenia",
+          "country": "AM",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "zm-timesofzambia",
+          "source": "Times of Zambia",
+          "country": "ZM",
+          "status": "failed",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.times.co.zm'. (_ssl.c:1011)>",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.times.co.zm'. (_ssl.c:1011)>"
+        },
+        {
+          "feed_id": "zw-newsday",
+          "source": "NewsDay",
+          "country": "ZW",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-24T13:05:54Z",
+          "stale_days": 3.1,
+          "threshold_days": 3,
+          "note": "最新記事が3.1日前で、閾値3日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "zw-newzimbabwe",
+          "source": "NewZimbabwe.com",
+          "country": "ZW",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 202: unexpected status",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 202: unexpected status"
+        },
+        {
+          "feed_id": "zw-nehanda",
+          "source": "Nehanda Radio",
+          "country": "ZW",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-23T14:45:38Z",
+          "stale_days": 4.1,
+          "threshold_days": 3,
+          "note": "最新記事が4.1日前で、閾値3日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "mz-clubofmoz",
+          "source": "Club of Mozambique",
+          "country": "MZ",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-23T14:51:01Z",
+          "stale_days": 4.1,
+          "threshold_days": 3,
+          "note": "最新記事が4.1日前で、閾値3日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "am-evnreport",
+          "source": "EVN Report",
+          "country": "AM",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-25T12:07:54Z",
+          "stale_days": 2.2,
+          "threshold_days": 2,
+          "note": "最新記事が2.2日前で、閾値2日を超えています（件数は50件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ar-econojournal",
+          "source": "EconoJournal",
+          "country": "AR",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-24T21:00:51Z",
+          "stale_days": 2.8,
+          "threshold_days": 2,
+          "note": "最新記事が2.8日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "au-reneweconomy",
+          "source": "RenewEconomy",
+          "country": "AU",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-24T04:30:19Z",
+          "stale_days": 3.5,
+          "threshold_days": 2,
+          "note": "最新記事が3.5日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "br-brasilmineral",
+          "source": "Brasil Mineral",
+          "country": "BR",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-23T16:57:20Z",
+          "stale_days": 4.0,
+          "threshold_days": 2,
+          "note": "最新記事が4.0日前で、閾値2日を超えています（件数は40件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ca-northernminer",
+          "source": "The Northern Miner",
+          "country": "CA",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-25T13:30:00Z",
+          "stale_days": 2.1,
+          "threshold_days": 2,
+          "note": "最新記事が2.1日前で、閾値2日を超えています（件数は20件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "cn-cgtn-business",
+          "source": "CGTN (Business)",
+          "country": "CN",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-21T14:13:18Z",
+          "stale_days": 6.1,
+          "threshold_days": 2,
+          "note": "最新記事が6.1日前で、閾値2日を超えています（件数は50件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "eg-egyptoilgas",
+          "source": "Egypt Oil & Gas",
+          "country": "EG",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-04-03T15:33:17Z",
+          "stale_days": 268.0,
+          "threshold_days": 2,
+          "note": "最新記事が268.0日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ga-legabonais",
+          "source": "Le Gabonais",
+          "country": "GA",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-16T10:36:05Z",
+          "stale_days": 11.2,
+          "threshold_days": 2,
+          "note": "最新記事が11.2日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ga-directinfos",
+          "source": "Direct Infos Gabon",
+          "country": "GA",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-24T11:52:26Z",
+          "stale_days": 3.2,
+          "threshold_days": 2,
+          "note": "最新記事が3.2日前で、閾値2日を超えています（件数は15件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "gb-energylivenews",
+          "source": "Energy Live News",
+          "country": "GB",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-25T02:00:00Z",
+          "stale_days": 2.6,
+          "threshold_days": 2,
+          "note": "最新記事が2.6日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "jp-gasenenews",
+          "source": "ガスエネルギー新聞",
+          "country": "JP",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-18T11:00:00Z",
+          "stale_days": 9.2,
+          "threshold_days": 2,
+          "note": "最新記事が9.2日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "kz-energyprom",
+          "source": "EnergyProm",
+          "country": "KZ",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-25T05:00:00Z",
+          "stale_days": 2.5,
+          "threshold_days": 2,
+          "note": "最新記事が2.5日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "mz-zitamar",
+          "source": "Zitamar News",
+          "country": "MZ",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-23T13:19:22Z",
+          "stale_days": 4.1,
+          "threshold_days": 2,
+          "note": "最新記事が4.1日前で、閾値2日を超えています（件数は15件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ni-nicaraguaactual",
+          "source": "Nicaragua Actual",
+          "country": "NI",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-22T22:07:18Z",
+          "stale_days": 4.8,
+          "threshold_days": 2,
+          "note": "最新記事が4.8日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "pe-rumbominero",
+          "source": "Rumbo Minero",
+          "country": "PE",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 2,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 415: Unsupported Media Type"
+        },
+        {
+          "feed_id": "ph-inquirer",
+          "source": "Philippine Daily Inquirer",
+          "country": "PH",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 2,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "ru-vedomosti-energy",
+          "source": "Ведомости (Энергетика)",
+          "country": "RU",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-24T22:45:31Z",
+          "stale_days": 2.7,
+          "threshold_days": 2,
+          "note": "最新記事が2.7日前で、閾値2日を超えています（件数は200件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "th-prachachat",
+          "source": "Prachachat Turakij",
+          "country": "TH",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-14T03:45:00Z",
+          "stale_days": 13.5,
+          "threshold_days": 2,
+          "note": "最新記事が13.5日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "tj-pressa",
+          "source": "Pressa.tj",
+          "country": "TJ",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-25T12:38:41Z",
+          "stale_days": 2.2,
+          "threshold_days": 2,
+          "note": "最新記事が2.2日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ug-businessfocus",
+          "source": "Business Focus",
+          "country": "UG",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-22T03:57:00Z",
+          "stale_days": 5.5,
+          "threshold_days": 2,
+          "note": "最新記事が5.5日前で、閾値2日を超えています（件数は20件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "vn-vietnamnews-economy",
+          "source": "Viet Nam News (Economy)",
+          "country": "VN",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 2,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "zw-independent",
+          "source": "The Zimbabwe Independent",
+          "country": "ZW",
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-23T15:08:23Z",
+          "stale_days": 4.1,
+          "threshold_days": 2,
+          "note": "最新記事が4.1日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-27T07:24:40Z"
+  "updated_at": "2026-12-27T16:21:06Z"
 }
