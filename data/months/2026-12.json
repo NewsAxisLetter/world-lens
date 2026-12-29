@@ -8105,12 +8105,23 @@
     },
     "2026-12-29": {
       "status": "ok",
-      "articles": 5518,
+      "articles": 7709,
       "countries": 54,
-      "feeds_ok": 244,
+      "feeds_ok": 243,
       "feeds_total": 270,
-      "generated_at": "2026-12-28T20:04:36Z",
+      "generated_at": "2026-12-29T04:17:07Z",
       "alerts": [
+        {
+          "feed_id": "br-brasildefato",
+          "source": "Brasil de Fato",
+          "country": "BR",
+          "status": "failed",
+          "error": "XMLとして読めませんでした: junk after document element: line 4773, column 3",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: junk after document element: line 4773, column 3"
+        },
         {
           "feed_id": "cd-zoomeco",
           "source": "Zoom Eco",
@@ -8134,37 +8145,26 @@
           "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
         },
         {
-          "feed_id": "cu-granma",
-          "source": "Granma",
-          "country": "CU",
-          "status": "failed",
-          "error": "URLError: <urlopen error timed out>",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
-        },
-        {
           "feed_id": "de-spiegel",
           "source": "Der Spiegel",
           "country": "DE",
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-17T16:03:00Z",
-          "stale_days": 11.2,
+          "stale_days": 11.5,
           "threshold_days": 3,
-          "note": "最新記事が11.2日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が11.5日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "eg-almasry",
           "source": "Al-Masry Al-Youm",
           "country": "EG",
           "status": "failed",
-          "error": "XMLとして読めませんでした: undefined entity: line 109, column 25",
+          "error": "XMLとして読めませんでした: undefined entity: line 39, column 25",
           "latest_published_at": null,
           "stale_days": null,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: undefined entity: line 109, column 25"
+          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: undefined entity: line 39, column 25"
         },
         {
           "feed_id": "in-express",
@@ -8195,9 +8195,20 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-22T11:00:00Z",
-          "stale_days": 6.4,
+          "stale_days": 6.7,
           "threshold_days": 3,
-          "note": "最新記事が6.4日前で、閾値3日を超えています（件数は12件あるため接続自体は成功しています）"
+          "note": "最新記事が6.7日前で、閾値3日を超えています（件数は12件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "ke-nation",
+          "source": "Daily Nation",
+          "country": "KE",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 404: Not Found",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
         },
         {
           "feed_id": "ma-alyaoum24",
@@ -8209,6 +8220,17 @@
           "stale_days": null,
           "threshold_days": 3,
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "ve-elpitazo",
+          "source": "El Pitazo",
+          "country": "VE",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 502: Bad Gateway",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 502: Bad Gateway"
         },
         {
           "feed_id": "ve-talcual",
@@ -8228,20 +8250,31 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-17T23:18:13Z",
-          "stale_days": 10.9,
+          "stale_days": 11.2,
           "threshold_days": 7,
-          "note": "最新記事が10.9日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
+          "note": "最新記事が11.2日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
+        },
+        {
+          "feed_id": "bo-abi",
+          "source": "ABI (Agencia Boliviana de Información)",
+          "country": "BO",
+          "status": "failed",
+          "error": "URLError: <urlopen error timed out>",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: URLError: <urlopen error timed out>"
         },
         {
           "feed_id": "ug-independent",
           "source": "The Independent (Uganda)",
           "country": "UG",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 500: Internal Server Error",
-          "latest_published_at": null,
-          "stale_days": null,
+          "status": "stale",
+          "error": null,
+          "latest_published_at": "2026-12-18T02:44:16Z",
+          "stale_days": 11.1,
           "threshold_days": 3,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 500: Internal Server Error"
+          "note": "最新記事が11.1日前で、閾値3日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "ua-espreso",
@@ -8266,26 +8299,15 @@
           "note": "取得失敗・今回の取得対象外: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.times.co.zm'. (_ssl.c:1011)>"
         },
         {
-          "feed_id": "zw-nehanda",
-          "source": "Nehanda Radio",
-          "country": "ZW",
-          "status": "stale",
-          "error": null,
-          "latest_published_at": "2026-12-23T14:45:38Z",
-          "stale_days": 5.2,
-          "threshold_days": 3,
-          "note": "最新記事が5.2日前で、閾値3日を超えています（件数は10件あるため接続自体は成功しています）"
-        },
-        {
           "feed_id": "au-reneweconomy",
           "source": "RenewEconomy",
           "country": "AU",
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-24T04:30:19Z",
-          "stale_days": 4.7,
+          "stale_days": 5.0,
           "threshold_days": 2,
-          "note": "最新記事が4.7日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が5.0日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "eg-egyptoilgas",
@@ -8294,9 +8316,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 269.2,
+          "stale_days": 269.5,
           "threshold_days": 2,
-          "note": "最新記事が269.2日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
+          "note": "最新記事が269.5日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "ga-legabonais",
@@ -8305,9 +8327,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-16T10:36:05Z",
-          "stale_days": 12.4,
+          "stale_days": 12.7,
           "threshold_days": 2,
-          "note": "最新記事が12.4日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が12.7日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -8338,9 +8360,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-24T22:45:31Z",
-          "stale_days": 3.9,
+          "stale_days": 4.2,
           "threshold_days": 2,
-          "note": "最新記事が3.9日前で、閾値2日を超えています（件数は200件あるため接続自体は成功しています）"
+          "note": "最新記事が4.2日前で、閾値2日を超えています（件数は200件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "sa-argaam",
@@ -8360,20 +8382,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-14T03:45:00Z",
-          "stale_days": 14.7,
+          "stale_days": 15.0,
           "threshold_days": 2,
-          "note": "最新記事が14.7日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
-        },
-        {
-          "feed_id": "vn-vietnamnews-economy",
-          "source": "Viet Nam News (Economy)",
-          "country": "VN",
-          "status": "failed",
-          "error": "HTTPError: HTTP Error 403: Forbidden",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+          "note": "最新記事が15.0日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "zw-miningzimbabwe",
@@ -8382,9 +8393,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-26T06:56:55Z",
-          "stale_days": 2.6,
+          "stale_days": 2.9,
           "threshold_days": 2,
-          "note": "最新記事が2.6日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が2.9日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "zw-independent",
@@ -8393,12 +8404,12 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-23T15:08:23Z",
-          "stale_days": 5.2,
+          "stale_days": 5.6,
           "threshold_days": 2,
-          "note": "最新記事が5.2日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が5.6日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         }
       ]
     }
   },
-  "updated_at": "2026-12-28T20:18:43Z"
+  "updated_at": "2026-12-29T04:31:50Z"
 }
