@@ -8401,12 +8401,23 @@
     },
     "2026-12-30": {
       "status": "ok",
-      "articles": 5596,
+      "articles": 8179,
       "countries": 54,
       "feeds_ok": 247,
       "feeds_total": 270,
-      "generated_at": "2026-12-29T17:17:59Z",
+      "generated_at": "2026-12-30T02:44:40Z",
       "alerts": [
+        {
+          "feed_id": "br-brasildefato",
+          "source": "Brasil de Fato",
+          "country": "BR",
+          "status": "failed",
+          "error": "XMLとして読めませんでした: junk after document element: line 4610, column 3",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: XMLとして読めませんでした: junk after document element: line 4610, column 3"
+        },
         {
           "feed_id": "cd-zoomeco",
           "source": "Zoom Eco",
@@ -8436,9 +8447,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-17T16:03:00Z",
-          "stale_days": 12.1,
+          "stale_days": 12.4,
           "threshold_days": 3,
-          "note": "最新記事が12.1日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
+          "note": "最新記事が12.4日前で、閾値3日を超えています（件数は20件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "eg-almasry",
@@ -8474,15 +8485,26 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 404: Not Found"
         },
         {
+          "feed_id": "it-repubblica",
+          "source": "la Repubblica",
+          "country": "IT",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
           "feed_id": "ke-elephant",
           "source": "The Elephant",
           "country": "KE",
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-22T11:00:00Z",
-          "stale_days": 7.3,
+          "stale_days": 7.7,
           "threshold_days": 3,
-          "note": "最新記事が7.3日前で、閾値3日を超えています（件数は12件あるため接続自体は成功しています）"
+          "note": "最新記事が7.7日前で、閾値3日を超えています（件数は12件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "ma-alyaoum24",
@@ -8524,9 +8546,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-17T23:18:13Z",
-          "stale_days": 11.8,
+          "stale_days": 12.1,
           "threshold_days": 7,
-          "note": "最新記事が11.8日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
+          "note": "最新記事が12.1日前で、閾値7日を超えています（件数は12件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "bo-abi",
@@ -8543,6 +8565,17 @@
           "feed_id": "ua-espreso",
           "source": "Espreso TV",
           "country": "UA",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 403: Forbidden",
+          "latest_published_at": null,
+          "stale_days": null,
+          "threshold_days": 3,
+          "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "feed_id": "hu-telex",
+          "source": "Telex",
+          "country": "HU",
           "status": "failed",
           "error": "HTTPError: HTTP Error 403: Forbidden",
           "latest_published_at": null,
@@ -8568,9 +8601,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-24T04:30:19Z",
-          "stale_days": 5.5,
+          "stale_days": 5.9,
           "threshold_days": 2,
-          "note": "最新記事が5.5日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が5.9日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "eg-egyptoilgas",
@@ -8579,20 +8612,9 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-04-03T15:33:17Z",
-          "stale_days": 270.1,
+          "stale_days": 270.5,
           "threshold_days": 2,
-          "note": "最新記事が270.1日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
-        },
-        {
-          "feed_id": "ga-legabonais",
-          "source": "Le Gabonais",
-          "country": "GA",
-          "status": "stale",
-          "error": null,
-          "latest_published_at": "2026-12-16T10:36:05Z",
-          "stale_days": 13.3,
-          "threshold_days": 2,
-          "note": "最新記事が13.3日前で、閾値2日を超えています（件数は10件あるため接続自体は成功しています）"
+          "note": "最新記事が270.5日前で、閾値2日を超えています（件数は1件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "jp-gasenenews",
@@ -8606,17 +8628,6 @@
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
         },
         {
-          "feed_id": "ni-nicaraguainvestiga",
-          "source": "Nicaragua Investiga",
-          "country": "NI",
-          "status": "failed",
-          "error": "TimeoutError: The read operation timed out",
-          "latest_published_at": null,
-          "stale_days": null,
-          "threshold_days": 2,
-          "note": "取得失敗・今回の取得対象外: TimeoutError: The read operation timed out"
-        },
-        {
           "feed_id": "ph-inquirer",
           "source": "Philippine Daily Inquirer",
           "country": "PH",
@@ -8626,17 +8637,6 @@
           "stale_days": null,
           "threshold_days": 2,
           "note": "取得失敗・今回の取得対象外: HTTPError: HTTP Error 403: Forbidden"
-        },
-        {
-          "feed_id": "ru-vedomosti-energy",
-          "source": "Ведомости (Энергетика)",
-          "country": "RU",
-          "status": "stale",
-          "error": null,
-          "latest_published_at": "2026-12-24T22:45:31Z",
-          "stale_days": 4.8,
-          "threshold_days": 2,
-          "note": "最新記事が4.8日前で、閾値2日を超えています（件数は200件あるため接続自体は成功しています）"
         },
         {
           "feed_id": "sa-argaam",
@@ -8656,12 +8656,12 @@
           "status": "stale",
           "error": null,
           "latest_published_at": "2026-12-14T03:45:00Z",
-          "stale_days": 15.6,
+          "stale_days": 16.0,
           "threshold_days": 2,
-          "note": "最新記事が15.6日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
+          "note": "最新記事が16.0日前で、閾値2日を超えています（件数は30件あるため接続自体は成功しています）"
         }
       ]
     }
   },
-  "updated_at": "2026-12-29T17:33:44Z"
+  "updated_at": "2026-12-30T02:59:08Z"
 }
